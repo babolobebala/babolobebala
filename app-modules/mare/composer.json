@@ -1,0 +1,24 @@
+{
+	"name": "modules/mare",
+	"description": "",
+	"type": "library",
+	"version": "1.0",
+	"license": "proprietary",
+	"require": {},
+	"autoload": {
+		"psr-4": {
+			"Modules\\Mare\\": "src/",
+			"Modules\\Mare\\Tests\\": "tests/",
+			"Modules\\Mare\\Database\\Factories\\": "database/factories/",
+			"Modules\\Mare\\Database\\Seeders\\": "database/seeders/"
+		}
+	},
+	"minimum-stability": "stable",
+	"extra": {
+		"laravel": {
+			"providers": [
+				"Modules\\Mare\\Providers\\MareServiceProvider"
+			]
+		}
+	}
+}

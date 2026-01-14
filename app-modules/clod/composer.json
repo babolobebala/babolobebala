@@ -1,0 +1,24 @@
+{
+	"name": "modules/clod",
+	"description": "",
+	"type": "library",
+	"version": "1.0",
+	"license": "proprietary",
+	"require": {},
+	"autoload": {
+		"psr-4": {
+			"Modules\\Clod\\": "src/",
+			"Modules\\Clod\\Tests\\": "tests/",
+			"Modules\\Clod\\Database\\Factories\\": "database/factories/",
+			"Modules\\Clod\\Database\\Seeders\\": "database/seeders/"
+		}
+	},
+	"minimum-stability": "stable",
+	"extra": {
+		"laravel": {
+			"providers": [
+				"Modules\\Clod\\Providers\\ClodServiceProvider"
+			]
+		}
+	}
+}

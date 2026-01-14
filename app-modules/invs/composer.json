@@ -1,0 +1,24 @@
+{
+	"name": "modules/invs",
+	"description": "",
+	"type": "library",
+	"version": "1.0",
+	"license": "proprietary",
+	"require": {},
+	"autoload": {
+		"psr-4": {
+			"Modules\\Invs\\": "src/",
+			"Modules\\Invs\\Tests\\": "tests/",
+			"Modules\\Invs\\Database\\Factories\\": "database/factories/",
+			"Modules\\Invs\\Database\\Seeders\\": "database/seeders/"
+		}
+	},
+	"minimum-stability": "stable",
+	"extra": {
+		"laravel": {
+			"providers": [
+				"Modules\\Invs\\Providers\\InvsServiceProvider"
+			]
+		}
+	}
+}

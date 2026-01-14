@@ -1,0 +1,273 @@
+/* INI DEFAULT, JANGAN DIRUBAH */
+html {
+    color-scheme: light;
+}
+
+html.dark {
+    color-scheme: dark;
+}
+
+.theme-zinc {
+    --background: 98% 0.003 247.858;
+    --foreground: 14% 0.004 247.858;
+
+    --primary: 0.34 0.0937 248.81;
+    --primary-foreground: 100% 0 0;
+
+    --secondary: 0.66 0.1587 49.83;
+    --secondary-foreground: 100% 0 0;
+
+    --muted: 92% 0.013 255.508;
+    --muted-foreground: 44% 0.043 257.281;
+
+    --accent: 80% 0.105 251.813;
+    --accent-foreground: 37% 0.146 265.522;
+
+    --success: 59% 0.145 163.225;
+    --success-foreground: 100% 0 0;
+
+    --destructive: 58% 0.253 17.585;
+    --destructive-foreground: 100% 0 0;
+
+    --card: 98% 0.003 247.858;
+    --card-foreground: 14% 0.004 247.858;
+
+    --popover: 98% 0.003 247.858;
+    --popover-foreground: 14% 0.004 247.858;
+
+    --border: 92% 0.013 255.508;
+    --input: 92% 0.013 255.508;
+
+    --ring: 92% 0.013 255.508;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0.44 0.0937 248.81; /* sama dengan Primary Dark */
+    --sidebar-foreground: 100% 0 0;
+
+    --sidebar-primary: 0.66 0.1587 49.83; /* sama dengan Secondary */
+    --sidebar-primary-foreground: 100% 0 0;
+
+    --sidebar-accent: 0.96 0.02 247.8;
+    --sidebar-accent-foreground: 0.15 0.03 247.8;
+
+    --sidebar-border: 92% 0.013 255.508;
+    --sidebar-ring: 92% 0.013 255.508;
+}
+
+.theme-zinc.dark {
+    --background: 14% 0.004 247.858;
+    --foreground: 98% 0.003 247.858;
+
+    --primary: 0.44 0.0937 248.81;
+    --primary-foreground: 100% 0 0;
+
+    --secondary: 0.76 0.1587 49.83;
+    --secondary-foreground: 100% 0 0;
+
+    --muted: 18% 0.013 255.508;
+    --muted-foreground: 64% 0.043 257.281;
+
+    --accent: 30% 0.105 251.813;
+    --accent-foreground: 87% 0.146 265.522;
+
+    --success: 49% 0.145 163.225;
+    --success-foreground: 100% 0 0;
+
+    --destructive: 48% 0.253 17.585;
+    --destructive-foreground: 100% 0 0;
+
+    --card: 14% 0.004 247.858;
+    --card-foreground: 98% 0.003 247.858;
+
+    --popover: 14% 0.004 247.858;
+    --popover-foreground: 98% 0.003 247.858;
+
+    --border: 18% 0.013 255.508;
+    --input: 18% 0.013 255.508;
+
+    --ring: 18% 0.013 255.508;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0.34 0.0937 248.81; /* sama dengan Primary Light */
+    --sidebar-foreground: 100% 0 0;
+
+    --sidebar-primary: 0.76 0.1587 49.83; /* sama dengan Secondary */
+    --sidebar-primary-foreground: 100% 0 0;
+
+    --sidebar-accent: 0.96 0.02 247.8;
+    --sidebar-accent-foreground: 0.15 0.03 247.8;
+
+    --sidebar-border: 92% 0.013 255.508;
+    --sidebar-ring: 92% 0.013 255.508;
+}
+
+/* INI CUSTOMIZABLE THEME */
+.theme-BPSKSB {
+    --background: 98% 0.003 247.858;
+    --foreground: 14% 0.004 247.858;
+
+    --primary: 0.34 0.0937 248.81;
+    --primary-foreground: 100% 0 0;
+
+    --secondary: 0.66 0.1587 49.83;
+    --secondary-foreground: 100% 0 0;
+
+    --muted: 92% 0.013 255.508;
+    --muted-foreground: 44% 0.043 257.281;
+
+    --accent: 80% 0.105 251.813;
+    --accent-foreground: 37% 0.146 265.522;
+
+    --success: 59% 0.145 163.225;
+    --success-foreground: 100% 0 0;
+
+    --destructive: 58% 0.253 17.585;
+    --destructive-foreground: 100% 0 0;
+
+    --card: 100% 0.003 247.858;
+    --card-foreground: 14% 0.004 247.858;
+
+    --popover: 100% 0.003 247.858;
+    --popover-foreground: 14% 0.004 247.858;
+
+    --border: 92% 0.013 255.508;
+    --input: 92% 0.013 255.508;
+
+    --ring: 92% 0.013 255.508;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0.44 0.0937 248.81; /* sama dengan Primary Dark */
+    --sidebar-foreground: 100% 0 0;
+
+    --sidebar-primary: 0.66 0.1587 49.83; /* sama dengan Secondary */
+    --sidebar-primary-foreground: 100% 0 0;
+
+    --sidebar-accent: 0.96 0.02 247.8;
+    --sidebar-accent-foreground: 0.15 0.03 247.8;
+
+    --sidebar-border: 92% 0.013 255.508;
+    --sidebar-ring: 92% 0.013 255.508;
+}
+
+.theme-BPSKSB.dark {
+    --background: 14% 0.004 247.858;
+    --foreground: 98% 0.003 247.858;
+
+    --primary: 0.44 0.0937 248.81;
+    --primary-foreground: 100% 0 0;
+
+    --secondary: 0.76 0.1587 49.83;
+    --secondary-foreground: 100% 0 0;
+
+    --muted: 18% 0.013 255.508;
+    --muted-foreground: 64% 0.043 257.281;
+
+    --accent: 30% 0.105 251.813;
+    --accent-foreground: 87% 0.146 265.522;
+
+    --success: 49% 0.145 163.225;
+    --success-foreground: 100% 0 0;
+
+    --destructive: 48% 0.253 17.585;
+    --destructive-foreground: 100% 0 0;
+
+    --card: 14% 0.004 247.858;
+    --card-foreground: 98% 0.003 247.858;
+
+    --popover: 14% 0.004 247.858;
+    --popover-foreground: 98% 0.003 247.858;
+
+    --border: 30% 0.013 255.508;
+    --input: 30% 0.013 255.508;
+
+    --ring: 30% 0.013 255.508;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0.34 0.0937 248.81; /* sama dengan Primary Light */
+    --sidebar-foreground: 100% 0 0;
+
+    --sidebar-primary: 0.76 0.1587 49.83; /* sama dengan Secondary */
+    --sidebar-primary-foreground: 100% 0 0;
+
+    --sidebar-accent: 0.96 0.02 247.8;
+    --sidebar-accent-foreground: 0.15 0.03 247.8;
+
+    --sidebar-border: 92% 0.013 255.508;
+    --sidebar-ring: 92% 0.013 255.508;
+}
+
+.theme-todo {
+    --background: 98% 0.003 247.858;
+    --foreground: 240 10% 3.9%;
+
+    --primary: 0.34 0.0937 248.81;
+    --primary-foreground: 100% 0 0;
+
+    --secondary: 0.66 0.1587 49.83;
+    --secondary-foreground: 100% 0 0;
+
+    --muted: 92% 0.013 255.508;
+    --muted-foreground: 44% 0.043 257.281;
+
+    --accent: 0.91 0.0912 98.38;
+    --accent-foreground: 42% 0.095 57.708;
+
+    --success: 59% 0.145 163.225;
+    --success-foreground: 100% 0 0;
+
+    --destructive: 58% 0.253 17.585;
+    --destructive-foreground: 100% 0 0;
+
+    --card: 98% 0.003 247.858;
+    --card-foreground: 240 10% 3.9%;
+
+    --popover: 98% 0.003 247.858;
+    --popover-foreground: 240 10% 3.9%;
+
+    --border: 92% 0.013 255.508;
+    --input: 92% 0.013 255.508;
+
+    --ring: 92% 0.013 255.508;
+
+    --radius: 0.5rem;
+}
+
+.theme-todo.dark {
+    --background: 98% 0.003 247.858;
+    --foreground: 240 10% 3.9%;
+
+    --primary: 0.34 0.0937 248.81;
+    --primary-foreground: 100% 0 0;
+
+    --secondary: 0.66 0.1587 49.83;
+    --secondary-foreground: 100% 0 0;
+
+    --muted: 92% 0.013 255.508;
+    --muted-foreground: 44% 0.043 257.281;
+
+    --accent: 0.91 0.0912 98.38;
+    --accent-foreground: 42% 0.095 57.708;
+
+    --success: 59% 0.145 163.225;
+    --success-foreground: 100% 0 0;
+
+    --destructive: 58% 0.253 17.585;
+    --destructive-foreground: 100% 0 0;
+
+    --card: 98% 0.003 247.858;
+    --card-foreground: 240 10% 3.9%;
+
+    --popover: 98% 0.003 247.858;
+    --popover-foreground: 240 10% 3.9%;
+
+    --border: 92% 0.013 255.508;
+    --input: 92% 0.013 255.508;
+
+    --ring: 92% 0.013 255.508;
+
+    --radius: 0.5rem;
+}
